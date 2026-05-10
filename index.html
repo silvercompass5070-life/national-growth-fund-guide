@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>대한민국 국민성장펀드 완전 정복 | 노후나침반</title>
+<meta name="description" content="5070 세대를 위한 국민성장펀드 완전 정복 — 최대 40% 소득공제, 20% 손실 방패, 9.9% 분리과세 핵심 정리. 노후나침반">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Nanum+Gothic:wght@400;700;800&family=Noto+Serif+KR:wght@400;700&display=swap');
+
+:root {
+  --brown:       #6B3A2A;
+  --brown-dark:  #3D1F12;
+  --brown-mid:   #8B5A3A;
+  --brown-light: #F5EDE7;
+  --brown-pale:  #FAF5F2;
+  --gold:        #C8922A;
+  --gold-light:  #FFF3D0;
+  --warm-dark:   #1A0F08;
+  --warm-white:  #FDF8F4;
+  --text:        #2C1810;
+  --muted:       #6B5040;
+  --warn:        #B03020;
+  --warn-bg:     #FFF0ED;
+  --white:       #FFFFFF;
+  --border:      rgba(107,58,42,.18);
+}
+
+* { box-sizing:border-box; margin:0; padding:0; }
+html { scroll-behavior:smooth; }
+body { font-family:'Nanum Gothic', sans-serif; background:var(--brown-pale); color:var(--text); line-height:1.8; }
+
+/* ─── HERO ─── */
+.hero {
+  background: linear-gradient(150deg, var(--warm-dark) 0%, var(--brown-dark) 50%, var(--brown) 100%);
+  color:var(--warm-white); padding:70px 20px 76px; text-align:center;
+  position:relative; overflow:hidden;
+}
+.hero::before {
+  content:''; position:absolute; inset:0;
+  background:url("data:image/svg+xml,%3Csvg width='40' height='40' viewBox='0 0 40 40' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='%23ffffff' fill-opacity='0.03'%3E%3Crect x='0' y='0' width='20' height='1'/%3E%3Crect x='0' y='0' width='1' height='20'/%3E%3C/g%3E%3C/svg%3E");
+}
+.hero::after {
+  content:''; position:absolute; bottom:-1px; left:0; right:0; height:50px;
+  background:var(--brown-pale);
+  clip-path: ellipse(55% 100% at 50% 100%);
+}
+.hero-badge {
+  display:inline-block; background:rgba(200,146,42,.25);
+  border:1px solid rgba(200,146,42,.40); border-radius:4px;
+  padding:5px 18px; font-size:12px; font-weight:700; letter-spacing:2px;
+  color:var(--gold); margin-bottom:22px; position:relative;
+}
+.hero h1 {
+  font-family:'Noto Serif KR', serif;
+  font-size:clamp(24px,5vw,44px); font-weight:700;
+  line-height:1.30; margin-bottom:16px; position:relative;
+}
+.hero h1 em { font-style:normal; color:var(--gold); }
+.hero-sub { font-size:clamp(13px,2.2vw,16px); opacity:.82; max-width:580px; margin:0 auto 16px; position:relative; }
+.hero-tags {
+  display:flex; gap:10px; justify-content:center; flex-wrap:wrap;
+  margin:0 auto 28px; position:relative;
+}
+.hero-tag-item {
+  background:rgba(255,255,255,.10); border:1px solid rgba(255,255,255,.20);
+  border-radius:4px; padding:6px 14px; font-size:13px; font-weight:700;
+}
+.hero-btns { display:flex; gap:12px; justify-content:center; flex-wrap:wrap; position:relative; }
+.btn { display:inline-block; padding:12px 26px; border-radius:4px; font-size:14px; font-weight:700; text-decoration:none; transition:all .2s; }
+.btn:hover { transform:translateY(-2px); box-shadow:0 6px 18px rgba(0,0,0,.20); }
+.btn-gold  { background:var(--gold); color:var(--warm-dark); }
+.btn-ghost { background:transparent; color:var(--warm-white); border:1px solid rgba(255,255,255,.40); }
+
+/* ─── LAYOUT ─── */
+.section { max-width:880px; margin:0 auto; padding:52px 20px; }
+.bg-white { background:var(--white); }
+.bg-white .section { padding:52px 20px; }
+.bg-brown-pale { background:var(--brown-light); }
+.bg-brown-pale .section { padding:52px 20px; }
+
+.sec-title {
+  font-family:'Noto Serif KR', serif;
+  font-size:clamp(17px,2.8vw,23px); font-weight:700; color:var(--brown-dark);
+  margin-bottom:24px; padding-bottom:10px; border-bottom:2px solid var(--brown);
+  display:flex; align-items:center; gap:10px;
+}
+.sec-num { color:var(--brown); font-size:14px; font-weight:800; }
+
+/* ─── CARDS ─── */
+.grid3 { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:16px; margin-bottom:24px; }
+.card {
+  background:var(--white); border-radius:8px; padding:24px 18px;
+  box-shadow:0 2px 12px rgba(107,58,42,.08); border-top:3px solid var(--brown);
+  transition:all .2s;
+}
+.card:hover { transform:translateY(-3px); box-shadow:0 8px 24px rgba(107,58,42,.14); }
+.card-icon  { font-size:24px; margin-bottom:10px; }
+.card-title { font-size:15px; font-weight:800; color:var(--brown-dark); margin-bottom:6px; }
+.card .big  { font-size:34px; font-weight:800; color:var(--brown); line-height:1.1; margin:6px 0; }
+.card .big-gold { font-size:34px; font-weight:800; color:var(--gold); line-height:1.1; margin:6px 0; }
+.card p     { font-size:13px; color:var(--muted); line-height:1.72; }
+
+/* ─── BENEFIT ROWS ─── */
+.benefit {
+  background:var(--white); border-radius:10px; padding:24px 22px; margin-bottom:16px;
+  box-shadow:0 2px 12px rgba(107,58,42,.07); border-left:4px solid var(--brown);
+  display:flex; gap:16px; align-items:flex-start;
+}
+.benefit-num {
+  flex-shrink:0; width:44px; height:44px; background:var(--brown);
+  color:var(--white); border-radius:6px;
+  display:flex; align-items:center; justify-content:center; font-size:15px; font-weight:800;
+}
+.benefit-body strong { display:block; font-size:16px; font-weight:800; color:var(--brown-dark); margin-bottom:5px; }
+.benefit-body p { font-size:13.5px; color:var(--muted); line-height:1.72; }
+
+/* ─── REFUND TABLE ─── */
+.refund-table { width:100%; border-collapse:collapse; margin:16px 0; border-radius:8px; overflow:hidden; box-shadow:0 2px 10px rgba(107,58,42,.08); }
+.refund-table th { background:var(--brown-dark); color:var(--warm-white); padding:13px 16px; text-align:left; font-size:14px; }
+.refund-table td { padding:14px 16px; font-size:14px; border-bottom:1px solid var(--border); background:var(--white); }
+.refund-table tr:last-child td { border-bottom:none; }
+.refund-highlight { color:var(--brown); font-weight:800; font-size:16px; }
+.refund-note { background:var(--brown); color:var(--white); font-weight:800; text-align:center; padding:12px; font-size:14px; border-radius:6px; margin-top:10px; }
+
+/* ─── INFO BOX ─── */
+.info-box {
+  background:var(--brown-light); border-left:4px solid var(--brown);
+  border-radius:6px; padding:16px 18px; margin:14px 0;
+  font-size:13.5px; color:var(--text); line-height:1.78;
+}
+.info-box strong { font-size:14px; display:block; margin-bottom:5px; color:var(--brown-dark); }
+
+/* ─── WARN BOX ─── */
+.warn-box {
+  background:var(--warn-bg); border:1px solid #E08070; border-radius:8px;
+  padding:18px 20px; margin:16px 0; display:flex; gap:12px; align-items:flex-start;
+}
+.warn-icon { font-size:20px; flex-shrink:0; }
+.warn-body strong { display:block; font-size:14px; color:var(--warn); margin-bottom:4px; }
+.warn-body p { font-size:13px; color:#664444; line-height:1.65; }
+
+/* ─── COMPARE TABLE ─── */
+.compare-table { width:100%; border-collapse:collapse; margin:16px 0; border-radius:8px; overflow:hidden; box-shadow:0 2px 10px rgba(107,58,42,.08); }
+.compare-table th { padding:12px 14px; font-size:14px; font-weight:800; text-align:left; }
+.compare-table th:first-child { background:#F0E8E4; color:var(--brown-dark); }
+.compare-table th:nth-child(2) { background:#DDD5CF; color:var(--muted); }
+.compare-table th:nth-child(3) { background:var(--brown); color:var(--white); }
+.compare-table td { padding:13px 14px; font-size:13.5px; border-bottom:1px solid var(--border); background:var(--white); vertical-align:top; }
+.compare-table tr:last-child td { border-bottom:none; }
+.compare-table td:nth-child(3) { color:var(--brown-dark); font-weight:700; }
+
+/* ─── 3 GEN ─── */
+.gen-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:0; }
+.gen-item { background:var(--white); padding:22px 18px; border:1px solid var(--border); border-right:none; }
+.gen-item:last-child { border-right:1px solid var(--border); }
+.gen-label { font-size:12px; font-weight:800; color:var(--brown); letter-spacing:1px; margin-bottom:8px; }
+.gen-title { font-size:16px; font-weight:800; color:var(--brown-dark); margin-bottom:8px; }
+.gen-item p { font-size:13px; color:var(--muted); line-height:1.68; }
+
+/* ─── CHECKLIST ─── */
+.checklist { list-style:none; }
+.checklist li {
+  padding:12px 16px; background:var(--white); border:1px solid var(--border);
+  border-radius:6px; margin-bottom:8px; font-size:13.5px;
+  display:flex; gap:10px; align-items:flex-start;
+}
+.checklist li::before { content:'✓'; color:var(--brown); font-weight:800; flex-shrink:0; }
+
+/* ─── HIGHLIGHT ─── */
+.highlight {
+  background:linear-gradient(135deg, var(--brown-dark), var(--brown));
+  color:var(--warm-white); border-radius:10px; padding:30px 24px; margin:28px 0; text-align:center;
+}
+.highlight h3 { font-family:'Noto Serif KR',serif; font-size:19px; font-weight:700; margin-bottom:10px; color:var(--gold); }
+.highlight p  { font-size:13.5px; opacity:.9; line-height:1.85; }
+
+/* ─── SELF CHECK ─── */
+.check3 { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:16px; margin-bottom:24px; }
+.check-item {
+  background:var(--white); border-radius:8px; padding:22px 18px;
+  box-shadow:0 2px 10px rgba(107,58,42,.07); text-align:center;
+  border-top:3px solid var(--gold);
+}
+.check-q { font-size:13px; font-weight:800; color:var(--gold); margin-bottom:10px; }
+.check-title { font-size:16px; font-weight:800; color:var(--brown-dark); margin-bottom:8px; }
+.check-item p { font-size:13px; color:var(--muted); line-height:1.65; }
+
+/* ─── TAG ROW ─── */
+.tag-row { display:flex; flex-wrap:wrap; gap:8px; margin-top:14px; }
+.tag { background:var(--brown-light); color:var(--brown-dark); border-radius:4px; padding:5px 12px; font-size:12px; font-weight:700; border:1px solid var(--border); }
+
+/* ─── DIVIDER ─── */
+.divider { height:2px; background:linear-gradient(90deg, transparent, var(--brown), transparent); border:none; margin:0; }
+
+/* ─── FOOTER ─── */
+footer { background:var(--brown-dark); color:rgba(253,248,244,.75); text-align:center; padding:44px 20px; font-size:13px; line-height:2; }
+footer .logo { font-family:'Noto Serif KR',serif; font-size:20px; font-weight:700; color:var(--gold); margin-bottom:10px; }
+footer a { color:var(--gold); text-decoration:none; font-weight:700; }
+
+/* ─── ANIM ─── */
+@keyframes fadeUp { from { opacity:0; transform:translateY(18px); } to { opacity:1; transform:translateY(0); } }
+.hero h1   { animation:fadeUp .65s ease both; }
+.hero-sub  { animation:fadeUp .65s .1s ease both; }
+.hero-tags { animation:fadeUp .65s .18s ease both; }
+.hero-btns { animation:fadeUp .65s .26s ease both; }
+
+@media (max-width:560px) {
+  .gen-grid { grid-template-columns:1fr; }
+  .gen-item { border-right:1px solid var(--border); border-bottom:none; }
+  .gen-item:last-child { border-bottom:1px solid var(--border); }
+  .hero { padding:52px 16px 64px; }
+}
+</style>
+</head>
+<body>
+
+<!-- ────── HERO ────── -->
+<header class="hero">
+  <div class="hero-badge">🧭 노후나침반 | 국민성장펀드</div>
+  <h1>대한민국 미래와 함께하는<br><em>'국민성장펀드'</em> 완전 정복</h1>
+  <p class="hero-sub">5070 세대를 위한 안정적 자산 증식 기회 — 정부가 뒷받침하는 파격적인 세제 혜택</p>
+  <div class="hero-tags">
+    <div class="hero-tag-item">📈 최대 40% 소득공제</div>
+    <div class="hero-tag-item">🛡️ 20% 손실 방패</div>
+    <div class="hero-tag-item">💰 9.9% 분리과세</div>
+  </div>
+  <div class="hero-btns">
+    <a class="btn btn-gold"  href="https://youtube.com/channel/UCAGQIQKaCIjlEOoFVuim4kw?si=pODLoxXqpqHf9F3b" target="_blank">▶ 유튜브 영상 보기</a>
+    <a class="btn btn-ghost" href="https://blog.naver.com/nohu_nachimban" target="_blank">📝 블로그 보기</a>
+  </div>
+</header>
+<hr class="divider">
+
+<!-- ────── 왜 지금인가 ────── -->
+<div class="section">
+  <h2 class="sec-title"><span class="sec-num">01</span> 왜 지금 국민성장펀드인가</h2>
+  <div class="grid3">
+    <div class="card">
+      <div class="card-icon">⚠️</div>
+      <div class="card-title">직면한 구조적 위기</div>
+      <p>저성장·고령화 위기 돌파구 필요. 인공지능·반도체 글로벌 기술 패권 경쟁 심화. 국가 성장 동력 확보가 시급합니다.</p>
+    </div>
+    <div class="card">
+      <div class="card-icon">🏗️</div>
+      <div class="card-title">150조 국가 프로젝트</div>
+      <div class="big">150조</div>
+      <p>5년간 총 투자 규모. 국민 참여분 연간 6,000억 원(5년 총 3조 원). 미래에셋·삼성·KB 3대 운용사 분산.</p>
+    </div>
+    <div class="card">
+      <div class="card-icon">🤝</div>
+      <div class="card-title">국가와 함께하는 성장</div>
+      <p>민간 자금 유입을 통한 국가 성장 동력 확보. 거대한 흐름에 동참하여 성장의 결실을 함께 공유합니다.</p>
+    </div>
+  </div>
+  <div class="info-box">
+    <strong>📌 어디에 투자하나 — 12대 첨단 전략 산업</strong>
+    인공지능(소버린 인공지능 구축)·반도체 / 바이오(임상 지원)·이차전지 / 방산·우주항공 / 수소 에너지·로봇 등 유망 중소·벤처 기업까지 폭넓게 투자합니다.
+  </div>
+</div>
+<hr class="divider">
+
+<!-- ────── 3가지 혜택 ────── -->
+<div class="bg-white">
+  <div class="section">
+    <h2 class="sec-title"><span class="sec-num">02</span> 정부가 뒷받침하는 3가지 파격 혜택</h2>
+
+    <div class="benefit">
+      <div class="benefit-num">① </div>
+      <div class="benefit-body">
+        <strong>투자액의 최대 40% 소득공제 (총 한도 1,800만 원)</strong>
+        <p>3천만 원 이하 투자 → 40% 공제(최대 1,200만 원) / 3천~5천만 원 → 20% 공제 / 5천~7천만 원 → 10% 공제</p>
+      </div>
+    </div>
+
+    <table class="refund-table">
+      <thead>
+        <tr>
+          <th>연봉 구간</th>
+          <th>투자금</th>
+          <th>실제 환급액</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>연봉 7,000만 원 (세율 26.4%)</td>
+          <td>2,000만 원</td>
+          <td><span class="refund-highlight">약 211만 원 환급</span></td>
+        </tr>
+        <tr>
+          <td>연봉 1억 원 이상 (세율 38.5%)</td>
+          <td>3,000만 원</td>
+          <td><span class="refund-highlight">약 462만 원 환급</span></td>
+        </tr>
+      </tbody>
+    </table>
+    <div class="refund-note">가입 즉시 확정 수익 효과 6~15% 발생</div>
+
+    <div class="benefit" style="margin-top:20px;">
+      <div class="benefit-num">② </div>
+      <div class="benefit-body">
+        <strong>정부가 먼저 맞는 '20% 손실 방패'</strong>
+        <p>정부 재정 1,200억 원 후순위 출자 → 손실 발생 시 정부 돈부터 먼저 삭감 → 원금 20% 하락까지 국민 원금 절대 보호. 단, 20% 초과 손실 시 원금 손실이 발생할 수 있습니다.</p>
+      </div>
+    </div>
+
+    <div class="benefit">
+      <div class="benefit-num">③ </div>
+      <div class="benefit-body">
+        <strong>배당 소득 9.9% 저율 분리과세</strong>
+        <p>일반 과세 15.4% → 펀드 혜택 9.9%로 절감. <b>핵심: 금융소득종합과세 합산 제외</b> → 건강보험료 피부양자 자격 유지에 유리하며 종합과세 추가 세 부담 원천 차단.</p>
+      </div>
+    </div>
+
+    <div class="info-box">
+      <strong>💡 슈퍼 개인종합자산관리계좌와 결합 시 절세 극대화</strong>
+      2026년 도입되는 슈퍼 개인종합자산관리계좌와 결합하면 기존 계좌 혜택을 유지하면서 국민성장펀드 전용 계좌를 추가 개설 가능. 
+      투자 원금 최대 40% 소득공제 + 투자 수익 비과세를 동시에 적용받는 가장 완벽한 절세 포트폴리오입니다.
+    </div>
+  </div>
+</div>
+<hr class="divider">
+
+<!-- ────── 뉴딜 펀드 차별점 ────── -->
+<div class="section">
+  <h2 class="sec-title"><span class="sec-num">03</span> 과거 뉴딜 펀드와의 차별점</h2>
+  <table class="compare-table">
+    <thead>
+      <tr>
+        <th>구분</th>
+        <th>과거 뉴딜 펀드</th>
+        <th>대한민국 국민성장펀드 (현재)</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>핵심 혜택</td>
+        <td>제한적 세제 지원</td>
+        <td>최대 40% 강력한 소득공제 추가</td>
+      </tr>
+      <tr>
+        <td>투자 대상</td>
+        <td>모호한 정책 테마 위주</td>
+        <td>인공지능·방산·반도체 등 글로벌 자본 집중 섹터</td>
+      </tr>
+      <tr>
+        <td>과거 성과 및 전망</td>
+        <td>평균 2.14% (모멘텀 상실)</td>
+        <td>글로벌 기술 패권 경쟁의 실질적 수혜 기대</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+<hr class="divider">
+
+<!-- ────── 주의사항 ────── -->
+<div class="bg-brown-pale">
+  <div class="section">
+    <h2 class="sec-title"><span class="sec-num">04</span> 반드시 확인해야 할 2가지 주의사항</h2>
+    <div class="warn-box">
+      <div class="warn-icon">⏰</div>
+      <div class="warn-body">
+        <strong>주의사항 1: 5년 폐쇄형 구조 — 유동성 확보가 먼저</strong>
+        <p>가입 후 5년간 원칙적으로 자금 회수 불가. 파격적 소득공제 유지를 위해 최소 3년 이상 보유 필수. 중도 해지 시 받았던 세제 혜택 모두 반환. <b>반드시 순수 여유 자금으로만 참여하세요.</b></p>
+      </div>
+    </div>
+    <div class="warn-box">
+      <div class="warn-icon">⚡</div>
+      <div class="warn-body">
+        <strong>주의사항 2: 원금 비보장 — 3가지 잠재적 변동성</strong>
+        <p>① 초과 손실 타격: 정부 보호막(20%) 초과 시 원금 손실 발생 가능<br>
+        ② 비상장 기업 변동성: 펀드 자산의 30% 이상이 비상장 벤처 기업 투자, 가치 변동성 높음<br>
+        ③ 운용사별 편차: 미래에셋·삼성·KB 운용사별 최종 수익률 차이 발생 가능</p>
+      </div>
+    </div>
+  </div>
+</div>
+<hr class="divider">
+
+<!-- ────── 가족 세대 전략 ────── -->
+<div class="bg-white">
+  <div class="section">
+    <h2 class="sec-title"><span class="sec-num">05</span> 가족을 위한 세대 초월 재테크 전략</h2>
+    <div class="gen-grid" style="border:1px solid var(--border); border-radius:8px; overflow:hidden; margin-bottom:24px;">
+      <div class="gen-item">
+        <div class="gen-label">1세대 — 부모님</div>
+        <div class="gen-title">연금 자산 재배치</div>
+        <p>안정적 노후 자금 일부를 분리과세(9.9%) 혜택 있는 본 펀드로 재배치. 건강보험료 인상 리스크 차단 + 실질 수익 향상.</p>
+      </div>
+      <div class="gen-item">
+        <div class="gen-label">2세대 — 고연봉 자녀</div>
+        <div class="gen-title">소득공제 극대화</div>
+        <p>세율 38.5% 자녀 명의로 가입 시 동일 금액 투자에도 최대 462만 원 환급. 세율이 높을수록 더 유리합니다.</p>
+      </div>
+      <div class="gen-item" style="border-right:1px solid var(--border);">
+        <div class="gen-label">3세대 — 미성년 손주</div>
+        <div class="gen-title">10년 비과세 증여</div>
+        <p>미성년자 10년 증여 비과세 한도(2,000만 원) 활용. 일찍부터 장기 투자 시작으로 인생의 출발선을 바꿉니다.</p>
+      </div>
+    </div>
+
+    <h2 class="sec-title" style="margin-top:36px;"><span class="sec-num">06</span> 가입 대상 및 가입 전 자가 점검 3가지</h2>
+    <div class="info-box" style="margin-bottom:20px;">
+      <strong>📋 가입 대상 및 조건</strong>
+      만 19세 이상 대한민국 거주자라면 소득 유무와 관계없이 누구나 가입 가능.<br>
+      단, 직전 3년 내 금융소득종합과세 대상자 이력이 있는 경우 세제 혜택 대상에서 제외.
+    </div>
+    <div class="check3">
+      <div class="check-item">
+        <div class="check-q">Q1. 자금의 성격</div>
+        <div class="check-title">순수 여유 자금인가?</div>
+        <p>향후 5년간 어떤 돌발 상황에서도 절대 건드리지 않을 여유 자금입니까?</p>
+      </div>
+      <div class="check-item">
+        <div class="check-q">Q2. 절세의 여력</div>
+        <div class="check-title">소득공제 여유가 있나?</div>
+        <p>현재 소득공제 한도(최대 2,500만 원)에 추가 혜택을 받을 여유 공간이 남아 있습니까?</p>
+      </div>
+      <div class="check-item">
+        <div class="check-q">Q3. 국가의 비전</div>
+        <div class="check-title">미래 성장을 믿는가?</div>
+        <p>인공지능·반도체 등 대한민국 첨단 전략 산업의 장기적 미래 성장을 믿으십니까?</p>
+      </div>
+    </div>
+
+    <div class="highlight">
+      <h3>5월 출시 — 선착순 기회를 잡으십시오!</h3>
+      <p>출시 일정: 2026년 5월 말 ~ 6월 초 예정<br>
+      한정된 물량: 국민 참여분 연간 단 6,000억 원 (조기 완판 예상)<br>
+      사전 준비: 출시 전 주거래 은행 및 증권사 계좌 개설, 공제 현황 사전 체크 필수<br><br>
+      <b style="color:var(--gold);">대한민국 경제 성장의 열매, 놓치지 마십시오 🏗️</b></p>
+    </div>
+    <div class="tag-row">
+      <span class="tag">#국민성장펀드</span>
+      <span class="tag">#소득공제40%</span>
+      <span class="tag">#손실방패</span>
+      <span class="tag">#배당분리과세</span>
+      <span class="tag">#인공지능투자</span>
+      <span class="tag">#방산투자</span>
+      <span class="tag">#5070재테크</span>
+      <span class="tag">#노후나침반</span>
+    </div>
+  </div>
+</div>
+
+<!-- ────── FOOTER ────── -->
+<footer>
+  <div class="logo">🧭 노후나침반</div>
+  <p>은퇴 후 삶의 방향을 잡아드리는 5070 시니어 전문 채널<br>연금·세금·금융·자산관리·노후건강</p>
+  <p style="margin-top:12px;">
+    <a href="https://youtube.com/channel/UCAGQIQKaCIjlEOoFVuim4kw?si=pODLoxXqpqHf9F3b" target="_blank">▶ 유튜브 채널</a>
+    &nbsp;&nbsp;|&nbsp;&nbsp;
+    <a href="https://blog.naver.com/nohu_nachimban" target="_blank">📝 네이버 블로그</a>
+  </p>
+  <p style="margin-top:14px; font-size:11px; opacity:.4;">본 콘텐츠는 일반적인 정보 제공을 목적으로 하며 투자 결정은 개인의 판단과 책임 하에 이루어져야 합니다. 원금 손실이 발생할 수 있습니다.</p>
+</footer>
+
+</body>
+</html>
